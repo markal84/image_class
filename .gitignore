@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.coverage
+*.egg-info/
+.venv/
+.DS_Store
+
+# Keep folders but ignore runtime files inside
+analyzed/*
+!analyzed/.gitkeep
+
+to_analyze/*
+!to_analyze/.gitkeep
